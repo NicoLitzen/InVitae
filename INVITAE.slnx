@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/INVITAE.Data/INVITAE.Data.csproj" />
+    <Project Path="src/INVITAE.Services/INVITAE.Services.csproj" />
+    <Project Path="src/INVITAE.Web/INVITAE.Web.csproj" />
+  </Folder>
+</Solution>
