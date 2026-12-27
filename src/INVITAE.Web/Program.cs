@@ -1,5 +1,9 @@
 var builder = WebApplication.CreateBuilder(args);
 
+// Gör att |DataDirectory| pekar på App_Data på alla datorer
+AppDomain.CurrentDomain.SetData("DataDirectory",
+    Path.Combine(builder.Environment.ContentRootPath, "App_Data"));
+
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
