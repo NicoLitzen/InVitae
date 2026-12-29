@@ -1,5 +1,6 @@
 using INVITAE.Data.Data;
 using INVITAE.Data.Entities;
+using INVITAE.Web;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -18,6 +19,7 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
     .AddEntityFrameworkStores<ApplicationDbContext>()
+    .AddErrorDescriber<SwedishIdentityErrorDescriber>()
     .AddDefaultTokenProviders();
 
 var app = builder.Build();

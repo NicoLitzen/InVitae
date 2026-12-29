@@ -1,0 +1,27 @@
+﻿@model INVITAE.Web.ViewModels.Account.CloseAccountViewModel
+@{
+    ViewData["Title"] = "Avsluta konto";
+}
+
+<h1>Avsluta konto</h1>
+
+<p>När du avslutar kontot kan du inte längre logga in, och din profil visas inte för andra.</p>
+<p>Skriv ditt lösenord för att bekräfta.</p>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="CloseAccount" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="mb-3">
+                <label asp-for="Password" class="form-label"></label>
+                <input asp-for="Password" class="form-control" autocomplete="current-password" />
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-danger">Avsluta mitt konto</button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
