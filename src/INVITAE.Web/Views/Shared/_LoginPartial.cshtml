@@ -1,0 +1,18 @@
+﻿<ul class="navbar-nav">
+	@if (User.Identity?.IsAuthenticated == true)
+	{
+		<li class="nav-item"><span class="nav-link text-dark">@User.Identity?.Name</span></li>
+		<li class="nav-item"><a class="nav-link text-dark" asp-controller="Account" asp-action="ChangePassword">Byt lösenord</a></li>
+		<li class="nav-item"><a class="nav-link text-dark" asp-controller="Account" asp-action="CloseAccount">Avsluta konto</a></li>
+		<li class="nav-item">
+			<form asp-controller="Account" asp-action="Logout" method="post">
+				<button type="submit" class="nav-link btn btn-link text-dark">Logga ut</button>
+			</form>
+		</li>
+	}
+	else
+	{
+		<li class="nav-item"><a class="nav-link text-dark" asp-controller="Account" asp-action="Register">Skapa konto</a></li>
+		<li class="nav-item"><a class="nav-link text-dark" asp-controller="Account" asp-action="Login">Logga in</a></li>
+	}
+</ul>

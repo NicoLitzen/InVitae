@@ -1,0 +1,35 @@
+﻿@model INVITAE.Web.ViewModels.Account.LoginViewModel
+@{
+	ViewData["Title"] = "Logga in";
+}
+<h1>Logga in</h1>
+@if (TempData["Message"] != null)
+{
+	<div class="alert alert-success">@TempData["Message"]</div>
+}
+<form method="post" asp-action="Login">
+	<div asp-validation-summary="All" class="text-danger"></div>
+	<div class="form-group row">
+		<div class="col-sm-2"><label asp-for="Email"></label></div>
+		<div class="col-sm-4"><input asp-for="Email" class="form-control" /></div>
+	</div>
+	<div class="form-group row">
+		<div class="col-sm-2"><label asp-for="Password"></label></div>
+		<div class="col-sm-4"><input asp-for="Password" class="form-control" /></div>
+	</div>
+	<div class="form-group row">
+		<div class="offset-sm-2 col-sm-4">
+			<input asp-for="RememberMe" />
+			<label asp-for="RememberMe"></label>
+		</div>
+	</div>
+	<div class="form-group row">
+		<div class="offset-sm-2 col-sm-4">
+			<button type="submit" class="btn btn-primary">Logga in</button>
+		</div>
+	</div>
+</form>
+<a asp-action="Register">Har du inget konto? Skapa konto</a>
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}
