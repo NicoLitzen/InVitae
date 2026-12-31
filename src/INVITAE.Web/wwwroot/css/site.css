@@ -42,17 +42,13 @@ body {
     color: #334155;
 }
 
-main h1,
-main p {
-    text-align: center;
-}
-
 main h1 {
+    text-align: center;
     margin: 2rem 0;
     color: #1E293B;
 }
 
-main form {
+.form-card {
     max-width: 600px;
     margin: 0 auto;
     padding: 1rem;
@@ -61,29 +57,29 @@ main form {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-    main form .form-group {
+    .form-card .form-group {
         margin: 1rem 0;
     }
 
-    main form .col-sm-2,
-    main form .col-sm-4 {
+    .form-card .col-sm-2,
+    .form-card .col-sm-4 {
         width: 100%;
     }
 
-    main form .offset-sm-2 {
+    .form-card .offset-sm-2 {
         margin: 0;
     }
 
-    main form label {
+    .form-card label {
         display: block;
         font-weight: bold;
     }
 
-    main form .btn {
+    .form-card .btn {
         width: 100%;
     }
 
-    main form ~ a {
+    .form-card ~ a {
         display: block;
         margin: 1rem 0;
         text-align: center;

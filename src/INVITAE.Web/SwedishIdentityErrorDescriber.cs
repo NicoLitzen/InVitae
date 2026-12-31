@@ -22,7 +22,7 @@ namespace INVITAE.Web
 
         public override IdentityError PasswordTooShort(int length)
         {
-            return CreateError(nameof(PasswordTooShort), "Lösenordet måste vara minst {length} tecken.");
+            return CreateError(nameof(PasswordTooShort), $"Lösenordet måste vara minst {length} tecken.");
         }
 
         public override IdentityError PasswordRequiresDigit()

@@ -3,7 +3,7 @@
 	ViewData["Title"] = "Skapa konto";
 }
 <h1>Skapa konto</h1>
-<form method="post" asp-action="Register">
+<form class="form-card" method="post" asp-action="Register">
 	<div asp-validation-summary="All" class="text-danger"></div>
 	<div class="form-group row">
 		<div class="col-sm-2"><label asp-for="Name"></label></div>
@@ -16,6 +16,11 @@
 	<div class="form-group row">
 		<div class="col-sm-2"><label asp-for="Password"></label></div>
 		<div class="col-sm-4"><input asp-for="Password" class="form-control" /></div>
+	</div>
+	<div class="form-group row">
+		<div class="offset-sm-2 col-sm-4">
+			<small>Minst 6 tecken, med stor och liten bokstav, siffra och specialtecken.</small>
+		</div>
 	</div>
 	<div class="form-group row">
 		<div class="col-sm-2"><label asp-for="ConfirmPassword"></label></div>
