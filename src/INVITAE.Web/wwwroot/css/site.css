@@ -96,3 +96,68 @@ main .alert {
     background-color: #DBEAFE;
     border-radius: 25px;
 }
+
+.account-page {
+    display: grid;
+    max-width: 900px;
+    margin: 2rem auto;
+    background-color: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+}
+
+.account-menu {
+    padding: 1rem 0.5rem;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+    .account-menu a,
+    .account-menu button {
+        display: block;
+        width: 100%;
+        padding: 0.4rem 0.75rem;
+        text-align: left;
+        text-decoration: none;
+        color: #334155;
+        background-color: transparent;
+        border: none;
+        border-radius: 4px;
+    }
+
+        .account-menu a:hover,
+        .account-menu button:hover {
+            color: #1E293B;
+            background-color: #E2E8F0;
+        }
+
+.account-content {
+    padding: 1.5rem 2rem;
+}
+
+    .account-content h1 {
+        margin: 0 0 1rem;
+        font-size: 1.5rem;
+    }
+
+    .account-content .form-card {
+        max-width: 420px;
+        padding: 0;
+        box-shadow: none;
+    }
+
+        .account-content .form-card .btn {
+            display: block;
+            width: auto;
+            margin: 0 auto;
+        }
+
+@media (min-width: 768px) {
+    .account-page {
+        grid-template-columns: 200px 1fr;
+    }
+
+    .account-menu {
+        border-bottom: none;
+        border-right: 1px solid #E2E8F0;
+    }
+}

@@ -1,0 +1,38 @@
+﻿@model INVITAE.Web.ViewModels.Profiles.EditProfileViewModel
+@{
+	ViewData["Title"] = "Redigera profil";
+}
+<div class="account-page">
+	<partial name="_AccountMenu" />
+	<div class="account-content">
+		<h1>Redigera profil</h1>
+		@if (TempData["Message"] != null)
+		{
+			<p class="alert alert-success">@TempData["Message"]</p>
+		}
+		<form class="form-card" method="post" asp-action="Edit">
+			<div asp-validation-summary="All" class="text-danger"></div>
+			<p>E-post: @User.Identity?.Name</p>
+			<div class="form-group">
+				<label asp-for="Name"></label>
+				<input asp-for="Name" class="form-control" />
+			</div>
+			<div class="form-group">
+				<label asp-for="Address"></label>
+				<input asp-for="Address" class="form-control" />
+			</div>
+			<div class="form-group">
+				<label asp-for="PhoneNumber"></label>
+				<input asp-for="PhoneNumber" class="form-control" />
+				<small>Format: 070-123 45 67 eller +46 70 123 45 67 (7–15 siffror).</small>
+			</div>
+			<div class="form-group">
+				<label><input asp-for="IsPrivate" /> Privat profil (syns bara för inloggade)</label>
+			</div>
+			<button type="submit" class="btn btn-primary">Spara</button>
+		</form>
+	</div>
+</div>
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}
